@@ -87,7 +87,7 @@ export function Contact() {
                     className="group flex items-center gap-3 rounded-xl border border-border bg-background-elevated px-5 py-4 transition-all duration-300 hover:border-primary/50 hover:-translate-x-1 w-full sm:w-fit sm:min-w-[240px]"
                   >
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
-                      <Icon size={18} />
+                      <Icon size={18} width={18} height={18} />
                     </span>
                     <span className="font-medium">{social.label}</span>
                   </a>

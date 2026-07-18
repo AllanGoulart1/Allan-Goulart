@@ -32,6 +32,16 @@ export function Hero() {
       <Container className="relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
           <div className="flex flex-col gap-7">
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.7, delay: 0.1 }}
+              className="lg:hidden w-56 sm:w-64 mx-auto"
+            >
+              <ProfilePhoto />
+            </motion.div>
+
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -116,7 +126,7 @@ export function Hero() {
                     title={social.label}
                     className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted transition-all duration-300 hover:border-primary hover:text-primary hover:-translate-y-0.5"
                   >
-                    <Icon size={16} />
+                    <Icon size={16} width={16} height={16} />
                   </a>
                 );
               })}
